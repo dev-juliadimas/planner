@@ -1,0 +1,148 @@
+*{
+    margin: 0; 
+    padding: 0;
+}
+
+body{
+    background-color: rgb(255, 223, 223);
+    font-family: 'Cinzel', sans-serif;
+}
+
+a{
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--cor-texto);
+}
+
+.sub-item:hover{
+    background-color: rgb(255, 222, 222);
+    margin-left: -12px;
+    padding-left: 20px;
+}
+
+.item:hover{
+    background-color: rgb(255, 222, 222);
+    margin-left: -10px;
+    padding-left: 10px;
+}
+
+.menu-lateral{
+    background-color: rgb(246, 180, 180);
+    width: 16%;
+    height: 100vb;
+    padding-top: 30px;
+    position: fixed;
+}
+
+.menu-superior{
+    background-color: rgb(246, 180, 180);
+    width: 100%;
+    height: 40px;
+    text-align: right;
+    position: fixed;
+    top:0;
+    left: 0;
+}
+
+.menu-inferior{
+    background-color: rgb(246, 180, 180);
+    width: 100%;
+    height: 40px;
+}
+
+.menu{
+    padding-left:10px; 
+    padding-top: 10px;
+}
+
+.sub-item{
+    padding-left: 8px;
+    margin-top: 2px;
+    color: #575757;
+}
+
+.item{
+    margin-top: 2px;
+}
+
+#aqui-item{
+    background-color: rgb(255, 222, 222);
+    margin-left: -10px;
+    padding-left: 10px;
+}
+
+#aqui-sub-item{
+    background-color: rgb(255, 222, 222);
+    margin-left: -12px;
+    padding-left: 20px;
+}
+
+.tela{
+    float: right;
+    margin-top: 40px;
+    width: 80%;
+    text-align: left;
+}
+
+.telaTarefas{
+    float: right;
+    margin-top: 80px;
+    width: 80%;
+    text-align: left;
+    margin-right: 30px;
+}
+
+li{
+    list-style-type: none;
+}
+
+input{
+    color: #131518;
+    font-size: 20px;
+    font-family: 'Cinzel', sans-serif;
+}
+
+textarea{
+    color: #131518;
+    font-size: 20px;
+    font-family: 'Cinzel', sans-serif;
+}
+
+select{
+    color: #131518;
+    font-size: 20px;
+    font-family: 'Cinzel', sans-serif;
+}
+
+.botaoTexto{
+    border-radius: 10px 10px;
+    padding: 10px;
+    font-family: 'Cinzel', sans-serif;
+    background-color: rgb(246, 180, 180);
+    border-color: rgb(255, 222, 222);
+    border-width: 0px;
+    font-size: 20px;
+    color: rgb(255, 222, 222);
+}
+.botaoTexto:hover{
+    background-color: rgb(255, 222, 222);
+    border-color: rgb(246, 180, 180);
+    cursor: pointer;
+    color: rgb(246, 180, 180);
+}
+
+.referencia {
+    float: left;
+    width: 4px;
+    height: 40px;
+}
+
+.tarefas{
+    display: inline-block;
+    width: max-content;
+}
+
+.tarefaLista{
+    float: right;
+
+}
